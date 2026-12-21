@@ -1,0 +1,29 @@
+{
+  "name": "@m1qn1/uma-core",
+  "version": "0.0.0-set-by-build",
+  "description": "UmaGluer's veteran logic (umadump import, filters, affinity) and GameTora game data, compiled from Rust to WebAssembly.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/m1qn1/uma-core.git"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./wasm/uma_core.d.ts",
+      "default": "./wasm/uma_core.js"
+    },
+    "./wasm/uma_core_bg.wasm": "./wasm/uma_core_bg.wasm",
+    "./types": {
+      "types": "./data/types.d.ts"
+    },
+    "./data/*.json": "./data/*.json"
+  },
+  "files": [
+    "wasm",
+    "data",
+    "README.md",
+    "LICENSE"
+  ]
+}

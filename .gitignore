@@ -1,0 +1,15 @@
+/target
+/npm/dist/
+node_modules/
+
+# GameTora download cache of scripts/sync-gametora.ts
+/.cache/
+
+# Personal game data: umadump exports contain account data (viewer_id etc.).
+# tests/oracle.rs and tests/js/oracle.test.mjs read local/dump_*/ and local/filters/.
+/local/
+
+.idea/
+.vscode/
+*.swp
+.DS_Store

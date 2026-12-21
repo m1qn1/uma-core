@@ -1,0 +1,17 @@
+[package]
+name = "uma_core"
+description = "Veteran model, umadump parser, filter engine and affinity shared by UmaGluer and UmaOverGlued."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[features]
+default = ["bundled"]
+# Embeds data/gametora/ (GameData::bundled) and the file loaders in `inputs`. The WebAssembly
+# build turns it off: the web app already downloads that data and passes it to GameData::from_json.
+bundled = []
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,887 @@
+[
+  {
+    "id": 102101,
+    "raceId": 1021,
+    "name": "Hanshin Juvenile Fillies",
+    "track": {
+      "id": 10009,
+      "name": "Hanshin"
+    },
+    "distance": 1600,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "junior",
+        "month": 12,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 102201,
+    "raceId": 1022,
+    "name": "Asahi Hai Futurity Stakes",
+    "track": {
+      "id": 10009,
+      "name": "Hanshin"
+    },
+    "distance": 1600,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "junior",
+        "month": 12,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 102401,
+    "raceId": 1024,
+    "name": "Hopeful Stakes",
+    "track": {
+      "id": 10005,
+      "name": "Nakayama"
+    },
+    "distance": 2000,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "junior",
+        "month": 12,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 110801,
+    "raceId": 1108,
+    "name": "Zen-Nippon Junior Yushun",
+    "track": {
+      "id": 10103,
+      "name": "Kawasaki"
+    },
+    "distance": 1600,
+    "surface": "dirt",
+    "direction": "left",
+    "career": [
+      {
+        "year": "junior",
+        "month": 12,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 100401,
+    "raceId": 1004,
+    "name": "Oka Sho",
+    "track": {
+      "id": 10009,
+      "name": "Hanshin"
+    },
+    "distance": 1600,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 4,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 100501,
+    "raceId": 1005,
+    "name": "Satsuki Sho",
+    "track": {
+      "id": 10005,
+      "name": "Nakayama"
+    },
+    "distance": 2000,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 4,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 100701,
+    "raceId": 1007,
+    "name": "NHK Mile Cup",
+    "track": {
+      "id": 10006,
+      "name": "Tokyo"
+    },
+    "distance": 1600,
+    "surface": "turf",
+    "direction": "left",
+    "career": [
+      {
+        "year": "classic",
+        "month": 5,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 100901,
+    "raceId": 1009,
+    "name": "Japanese Oaks",
+    "track": {
+      "id": 10006,
+      "name": "Tokyo"
+    },
+    "distance": 2400,
+    "surface": "turf",
+    "direction": "left",
+    "career": [
+      {
+        "year": "classic",
+        "month": 5,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 101001,
+    "raceId": 1010,
+    "name": "Tokyo Yushun (Japanese Derby)",
+    "track": {
+      "id": 10006,
+      "name": "Tokyo"
+    },
+    "distance": 2400,
+    "surface": "turf",
+    "direction": "left",
+    "career": [
+      {
+        "year": "classic",
+        "month": 5,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 101101,
+    "raceId": 1011,
+    "name": "Yasuda Kinen",
+    "track": {
+      "id": 10006,
+      "name": "Tokyo"
+    },
+    "distance": 1600,
+    "surface": "turf",
+    "direction": "left",
+    "career": [
+      {
+        "year": "classic",
+        "month": 6,
+        "half": "early"
+      },
+      {
+        "year": "senior",
+        "month": 6,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 101201,
+    "raceId": 1012,
+    "name": "Takarazuka Kinen",
+    "track": {
+      "id": 10009,
+      "name": "Hanshin"
+    },
+    "distance": 2200,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 6,
+        "half": "late"
+      },
+      {
+        "year": "senior",
+        "month": 6,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 110201,
+    "raceId": 1102,
+    "name": "Japan Dirt Derby",
+    "track": {
+      "id": 10101,
+      "name": "Oi"
+    },
+    "distance": 2000,
+    "surface": "dirt",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 7,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 101301,
+    "raceId": 1013,
+    "name": "Sprinters Stakes",
+    "track": {
+      "id": 10005,
+      "name": "Nakayama"
+    },
+    "distance": 1200,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 9,
+        "half": "late"
+      },
+      {
+        "year": "senior",
+        "month": 9,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 111001,
+    "raceId": 1110,
+    "name": "M.C. Nambu Hai",
+    "track": {
+      "id": 10105,
+      "name": "Morioka"
+    },
+    "distance": 1600,
+    "surface": "dirt",
+    "direction": "left",
+    "career": [
+      {
+        "year": "classic",
+        "month": 10,
+        "half": "early"
+      },
+      {
+        "year": "senior",
+        "month": 10,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 101401,
+    "raceId": 1014,
+    "name": "Shuka Sho",
+    "track": {
+      "id": 10008,
+      "name": "Kyoto"
+    },
+    "distance": 2000,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 10,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 101501,
+    "raceId": 1015,
+    "name": "Kikuka Sho",
+    "track": {
+      "id": 10008,
+      "name": "Kyoto"
+    },
+    "distance": 3000,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 10,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 101601,
+    "raceId": 1016,
+    "name": "Tenno Sho (Autumn)",
+    "track": {
+      "id": 10006,
+      "name": "Tokyo"
+    },
+    "distance": 2000,
+    "surface": "turf",
+    "direction": "left",
+    "career": [
+      {
+        "year": "classic",
+        "month": 10,
+        "half": "late"
+      },
+      {
+        "year": "senior",
+        "month": 10,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 101701,
+    "raceId": 1017,
+    "name": "Queen Elizabeth II Cup",
+    "track": {
+      "id": 10008,
+      "name": "Kyoto"
+    },
+    "distance": 2200,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 11,
+        "half": "early"
+      },
+      {
+        "year": "senior",
+        "month": 11,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 110301,
+    "raceId": 1103,
+    "name": "JBC Ladies’ Classic",
+    "track": {
+      "id": 10101,
+      "name": "Oi"
+    },
+    "distance": 1800,
+    "surface": "dirt",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 11,
+        "half": "early"
+      },
+      {
+        "year": "senior",
+        "month": 11,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 110401,
+    "raceId": 1104,
+    "name": "JBC Sprint",
+    "track": {
+      "id": 10101,
+      "name": "Oi"
+    },
+    "distance": 1200,
+    "surface": "dirt",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 11,
+        "half": "early"
+      },
+      {
+        "year": "senior",
+        "month": 11,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 110501,
+    "raceId": 1105,
+    "name": "JBC Classic",
+    "track": {
+      "id": 10101,
+      "name": "Oi"
+    },
+    "distance": 2000,
+    "surface": "dirt",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 11,
+        "half": "early"
+      },
+      {
+        "year": "senior",
+        "month": 11,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 101801,
+    "raceId": 1018,
+    "name": "Mile Championship",
+    "track": {
+      "id": 10008,
+      "name": "Kyoto"
+    },
+    "distance": 1600,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 11,
+        "half": "late"
+      },
+      {
+        "year": "senior",
+        "month": 11,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 101901,
+    "raceId": 1019,
+    "name": "Japan Cup",
+    "track": {
+      "id": 10006,
+      "name": "Tokyo"
+    },
+    "distance": 2400,
+    "surface": "turf",
+    "direction": "left",
+    "career": [
+      {
+        "year": "classic",
+        "month": 11,
+        "half": "late"
+      },
+      {
+        "year": "senior",
+        "month": 11,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 102001,
+    "raceId": 1020,
+    "name": "Champions Cup",
+    "track": {
+      "id": 10007,
+      "name": "Chukyo"
+    },
+    "distance": 1800,
+    "surface": "dirt",
+    "direction": "left",
+    "career": [
+      {
+        "year": "classic",
+        "month": 12,
+        "half": "early"
+      },
+      {
+        "year": "senior",
+        "month": 12,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 102301,
+    "raceId": 1023,
+    "name": "Arima Kinen",
+    "track": {
+      "id": 10005,
+      "name": "Nakayama"
+    },
+    "distance": 2500,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 12,
+        "half": "late"
+      },
+      {
+        "year": "senior",
+        "month": 12,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 110601,
+    "raceId": 1106,
+    "name": "Tokyo Daishoten",
+    "track": {
+      "id": 10101,
+      "name": "Oi"
+    },
+    "distance": 2000,
+    "surface": "dirt",
+    "direction": "right",
+    "career": [
+      {
+        "year": "classic",
+        "month": 12,
+        "half": "late"
+      },
+      {
+        "year": "senior",
+        "month": 12,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 110701,
+    "raceId": 1107,
+    "name": "Kawasaki Kinen",
+    "track": {
+      "id": 10103,
+      "name": "Kawasaki"
+    },
+    "distance": 2100,
+    "surface": "dirt",
+    "direction": "left",
+    "career": [
+      {
+        "year": "senior",
+        "month": 2,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 100101,
+    "raceId": 1001,
+    "name": "February Stakes",
+    "track": {
+      "id": 10006,
+      "name": "Tokyo"
+    },
+    "distance": 1600,
+    "surface": "dirt",
+    "direction": "left",
+    "career": [
+      {
+        "year": "senior",
+        "month": 2,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 100201,
+    "raceId": 1002,
+    "name": "Takamatsunomiya Kinen",
+    "track": {
+      "id": 10007,
+      "name": "Chukyo"
+    },
+    "distance": 1200,
+    "surface": "turf",
+    "direction": "left",
+    "career": [
+      {
+        "year": "senior",
+        "month": 3,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 100301,
+    "raceId": 1003,
+    "name": "Osaka Hai",
+    "track": {
+      "id": 10009,
+      "name": "Hanshin"
+    },
+    "distance": 2000,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "senior",
+        "month": 3,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 100601,
+    "raceId": 1006,
+    "name": "Tenno Sho (Spring)",
+    "track": {
+      "id": 10008,
+      "name": "Kyoto"
+    },
+    "distance": 3200,
+    "surface": "turf",
+    "direction": "right",
+    "career": [
+      {
+        "year": "senior",
+        "month": 4,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 100801,
+    "raceId": 1008,
+    "name": "Victoria Mile",
+    "track": {
+      "id": 10006,
+      "name": "Tokyo"
+    },
+    "distance": 1600,
+    "surface": "turf",
+    "direction": "left",
+    "career": [
+      {
+        "year": "senior",
+        "month": 5,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 110901,
+    "raceId": 1109,
+    "name": "Kashiwa Kinen",
+    "track": {
+      "id": 10104,
+      "name": "Funabashi"
+    },
+    "distance": 1600,
+    "surface": "dirt",
+    "direction": "left",
+    "career": [
+      {
+        "year": "senior",
+        "month": 5,
+        "half": "early"
+      }
+    ]
+  },
+  {
+    "id": 110101,
+    "raceId": 1101,
+    "name": "Teio Sho",
+    "track": {
+      "id": 10101,
+      "name": "Oi"
+    },
+    "distance": 2000,
+    "surface": "dirt",
+    "direction": "right",
+    "career": [
+      {
+        "year": "senior",
+        "month": 6,
+        "half": "late"
+      }
+    ]
+  },
+  {
+    "id": 102501,
+    "raceId": 1025,
+    "name": "Takarazuka Kinen",
+    "track": {
+      "id": 10008,
+      "name": "Kyoto"
+    },
+    "distance": 2200,
+    "surface": "turf",
+    "direction": "right",
+    "career": []
+  },
+  {
+    "id": 102701,
+    "raceId": 1027,
+    "name": "Tenno Sho (Spring)",
+    "track": {
+      "id": 10009,
+      "name": "Hanshin"
+    },
+    "distance": 3200,
+    "surface": "turf",
+    "direction": "right",
+    "career": []
+  },
+  {
+    "id": 102801,
+    "raceId": 1028,
+    "name": "Satsuki Sho",
+    "track": {
+      "id": 10006,
+      "name": "Tokyo"
+    },
+    "distance": 2000,
+    "surface": "turf",
+    "direction": "left",
+    "career": []
+  },
+  {
+    "id": 111101,
+    "raceId": 1111,
+    "name": "JBC Ladies’ Classic",
+    "track": {
+      "id": 10103,
+      "name": "Kawasaki"
+    },
+    "distance": 1600,
+    "surface": "dirt",
+    "direction": "left",
+    "career": []
+  },
+  {
+    "id": 111201,
+    "raceId": 1112,
+    "name": "JBC Sprint",
+    "track": {
+      "id": 10103,
+      "name": "Kawasaki"
+    },
+    "distance": 1400,
+    "surface": "dirt",
+    "direction": "left",
+    "career": []
+  },
+  {
+    "id": 111301,
+    "raceId": 1113,
+    "name": "JBC Classic",
+    "track": {
+      "id": 10103,
+      "name": "Kawasaki"
+    },
+    "distance": 2100,
+    "surface": "dirt",
+    "direction": "left",
+    "career": []
+  },
+  {
+    "id": 111401,
+    "raceId": 1114,
+    "name": "JBC Ladies’ Classic",
+    "track": {
+      "id": 10104,
+      "name": "Funabashi"
+    },
+    "distance": 1600,
+    "surface": "dirt",
+    "direction": "left",
+    "career": []
+  },
+  {
+    "id": 111501,
+    "raceId": 1115,
+    "name": "JBC Sprint",
+    "track": {
+      "id": 10104,
+      "name": "Funabashi"
+    },
+    "distance": 1000,
+    "surface": "dirt",
+    "direction": "left",
+    "career": []
+  },
+  {
+    "id": 111601,
+    "raceId": 1116,
+    "name": "JBC Classic",
+    "track": {
+      "id": 10104,
+      "name": "Funabashi"
+    },
+    "distance": 1800,
+    "surface": "dirt",
+    "direction": "left",
+    "career": []
+  },
+  {
+    "id": 111701,
+    "raceId": 1117,
+    "name": "JBC Ladies’ Classic",
+    "track": {
+      "id": 10105,
+      "name": "Morioka"
+    },
+    "distance": 1800,
+    "surface": "dirt",
+    "direction": "left",
+    "career": []
+  },
+  {
+    "id": 111801,
+    "raceId": 1118,
+    "name": "JBC Sprint",
+    "track": {
+      "id": 10105,
+      "name": "Morioka"
+    },
+    "distance": 1200,
+    "surface": "dirt",
+    "direction": "left",
+    "career": []
+  },
+  {
+    "id": 111901,
+    "raceId": 1119,
+    "name": "JBC Classic",
+    "track": {
+      "id": 10105,
+      "name": "Morioka"
+    },
+    "distance": 2000,
+    "surface": "dirt",
+    "direction": "left",
+    "career": []
+  },
+  {
+    "id": 120101,
+    "raceId": 1201,
+    "name": "Prix de l'Arc de Triomphe",
+    "track": {
+      "id": 10201,
+      "name": "Longchamp"
+    },
+    "distance": 2400,
+    "surface": "turf",
+    "direction": "right",
+    "career": []
+  }
+]

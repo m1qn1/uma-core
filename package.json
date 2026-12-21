@@ -1,0 +1,15 @@
+{
+  "name": "uma-core-dev",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync:data": "node scripts/sync-gametora.ts",
+    "build:npm": "scripts/build-npm.sh",
+    "test:js": "node --test 'tests/js/*.test.mjs'",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "~7.0.2"
+  }
+}

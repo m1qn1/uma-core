@@ -1,0 +1,63 @@
+name: Sync game data
+
+# Pulls global-server trainees, skills, G1 races, affinity groups and spark ids from GameTora
+# once a day and opens (or updates) a single pull request when the data changed. Merging it
+# changes nothing for the apps until a release: bump the version and run Deploy, then update
+# UmaGluer (npm) and UmaOverGlued (Cargo git tag).
+#
+# PRs opened with the default GITHUB_TOKEN don't trigger other workflows. To get
+# checks / auto-merge on them, add a fine-grained PAT (contents + pull requests:
+# read & write on this repo) as the DATA_SYNC_TOKEN secret.
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      # Remembers GameTora's file hashes and downloaded files between runs, so an
+      # unchanged day costs one request. If the cache is evicted, the next run
+      # just downloads the files again.
+      - uses: actions/cache@v6
+        with:
+          path: .cache/gametora
+          key: gametora-${{ github.run_id }}
+          restore-keys: gametora-
+
+      - name: Sync from GameTora
+        run: node scripts/sync-gametora.ts
+        env:
+          SYNC_USER_AGENT: uma-core
+
+      - uses: peter-evans/create-pull-request@v8
+        with:
+          token: ${{ secrets.DATA_SYNC_TOKEN || github.token }}
+          branch: bot/gametora-sync
+          delete-branch: true
+          add-paths: |
+            data/gametora/**
+          commit-message: 'chore(data): sync global game data from GameTora'
+          title: 'chore(data): sync global game data from GameTora'
+          body: |
+            Automated update of `data/gametora/` from [GameTora](https://gametora.com/umamusume) (global server only).
+
+            Check the diff for new trainees, skills or G1 races, then merge and release a new version.
+            Warnings, if any, are in the workflow run summary.

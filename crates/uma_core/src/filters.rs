@@ -4,7 +4,7 @@
 //! active filter is strong enough to keep; the rest are transfer candidates (the overlay's
 //! red boxes). Filters are read from the JSON UmaGluer keeps in `localStorage["umagluer.filters"]`.
 
-use serde_json::Value;
+use serde_json::{Value, json};
 
 use crate::affinity::{best_target_affinity, g1_bonus};
 use crate::gamedata::GameData;
@@ -51,6 +51,83 @@ pub struct Filter {
     pub active: bool,
     /// Never empty.
     pub conditions: Vec<Condition>,
+}
+
+impl Scope {
+    pub fn as_str(self) -> &'static str {
+        match self {
+            Self::Total => "total",
+            Self::Veteran => "veteran",
+        }
+    }
+
+    /// Highest possible stars of one spark: three umamusume with 3★ each, or the veteran
+    /// alone (UmaGluer's `MAX_STARS`).
+    pub fn max_stars(self) -> i64 {
+        match self {
+            Self::Total => 9,
+            Self::Veteran => 3,
+        }
+    }
+}
+
+impl Condition {
+    /// In UmaGluer's `FilterCondition` shape, which [`normalize_condition`] reads back.
+    pub fn to_value(&self) -> Value {
+        match self {
+            Self::Affinity {
+                value,
+                include_targets,
+            } => json!({
+                "kind": "affinity",
+                "value": number(*value),
+                "includeTargets": include_targets,
+            }),
+            Self::Spark(s) => {
+                let (kind, key, v) = match &s.target {
+                    SparkTarget::Blue(b) => ("blue", "spark", json!(b.as_str())),
+                    SparkTarget::Pink(p) => ("pink", "spark", json!(p.as_str())),
+                    SparkTarget::White(WhiteKey::Skill(id)) => ("skill", "skillId", json!(id)),
+                    SparkTarget::White(WhiteKey::Race(name)) => ("race", "race", json!(name)),
+                    SparkTarget::White(WhiteKey::Scenario(id)) => {
+                        ("scenario", "scenarioId", json!(id))
+                    }
+                };
+                let mut o = serde_json::Map::new();
+                o.insert("kind".into(), json!(kind));
+                o.insert(key.into(), v);
+                o.insert("scope".into(), json!(s.scope.as_str()));
+                o.insert("stars".into(), json!(s.stars));
+                Value::Object(o)
+            }
+        }
+    }
+}
+
+impl Filter {
+    /// In UmaGluer's `VeteranFilter` shape (one entry of `umagluer.filters`).
+    pub fn to_value(&self) -> Value {
+        json!({
+            "id": self.id,
+            "name": self.name,
+            "active": self.active,
+            "conditions": self.conditions.iter().map(Condition::to_value).collect::<Vec<_>>(),
+        })
+    }
+}
+
+/// The filters as UmaGluer stores and exports them: the `umagluer.filters` JSON array.
+pub fn filters_to_value(filters: &[Filter]) -> Value {
+    Value::Array(filters.iter().map(Filter::to_value).collect())
+}
+
+/// Whole numbers as integers (`51`, not `51.0`), as JavaScript writes them.
+fn number(v: f64) -> Value {
+    if v.fract() == 0.0 && v.abs() < 9.0e15 {
+        json!(v as i64)
+    } else {
+        json!(v)
+    }
 }
 
 /// Stars of the condition's spark, summed over the umamusume in its scope (0 when absent).
@@ -240,6 +317,26 @@ mod tests {
         );
         assert!(parse_filters("not json").is_empty());
         assert!(parse_filters("{}").is_empty());
+    }
+
+    #[test]
+    fn serialised_filters_read_back() {
+        let json = r#"[
+          {"id":"a","name":"Every kind","active":false,"conditions":[
+            {"kind":"blue","spark":"speed","scope":"total","stars":3},
+            {"kind":"pink","spark":"late","scope":"veteran","stars":2},
+            {"kind":"skill","skillId":200332,"scope":"total","stars":4},
+            {"kind":"race","race":"Tokyo Yushun (Japanese Derby)","scope":"veteran","stars":1},
+            {"kind":"scenario","scenarioId":30004,"scope":"total","stars":2},
+            {"kind":"affinity","value":51,"includeTargets":true},
+            {"kind":"affinity","value":12.5,"includeTargets":false}
+          ]}
+        ]"#;
+        let filters = parse_filters(json);
+        let out = filters_to_value(&filters);
+        assert_eq!(parse_filters_value(&out), filters);
+        let want: Value = serde_json::from_str(json).unwrap();
+        assert_eq!(out, want, "same JSON as UmaGluer writes");
     }
 
     #[test]

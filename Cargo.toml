@@ -3,7 +3,7 @@ resolver = "3"
 members = ["crates/uma_core", "crates/uma_core_wasm"]
 
 [workspace.package]
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/m1qn1/uma-core"

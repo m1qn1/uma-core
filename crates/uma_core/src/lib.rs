@@ -6,6 +6,7 @@
 //! crate keeps it and says so.
 
 pub mod affinity;
+pub mod catalog;
 pub mod filters;
 pub mod gamedata;
 #[cfg(feature = "bundled")]
@@ -17,10 +18,13 @@ pub use affinity::{
     ParentG1Bonus, SHARED_G1_POINTS, TargetAffinity, best_target_affinity, g1_bonus,
     g1_bonus_parents, target_affinity,
 };
+pub use catalog::{
+    Catalog, CatalogSources, CharacterOption, RaceOption, ScenarioOption, SkillOption,
+};
 pub use filters::{
     Condition, Filter, FilterContext, Scope, SparkCondition, SparkTarget, TargetContext,
-    condition_value, is_hidden, normalize_condition, parse_filters, parse_filters_value,
-    parse_targets, passes_filter, spark_stars,
+    condition_value, filters_to_value, is_hidden, normalize_condition, parse_filters,
+    parse_filters_value, parse_targets, passes_filter, spark_stars,
 };
 pub use gamedata::{GameData, GameDataSources};
 pub use model::{BlueSpark, PinkSpark, TypedSpark, Uma, Veteran, WhiteKey, sort_by_acquired};

@@ -7,6 +7,9 @@
     "type": "git",
     "url": "git+https://github.com/m1qn1/uma-core.git"
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "sideEffects": false,
   "exports": {

@@ -5,7 +5,10 @@ The veteran logic shared by [UmaGluer](https://github.com/m1qn1/UmaGluer) (web a
 
 - **umadump import**: veterans and their parents from Werseter's `trained_chara_data.json` or
   rockisch's `data.json`
-- **filters**: UmaGluer's saved "keep" filters (spark stars, affinity) and their normalisation
+- **filters**: UmaGluer's saved "keep" filters (spark stars, affinity), their normalisation and
+  their JSON (`Filter::to_value`, `filters_to_value`: the format both apps import and export)
+- **catalog**: what a filter editor picks from (white skills, G1 races, scenarios, characters) and
+  UmaGluer's filter descriptions, for UmaOverGlued's native editor
 - **affinity**: GameTora's global-server compatibility (relations, shared G1 wins)
 - **game data**: `data/gametora/`, synced daily from [GameTora](https://gametora.com/umamusume)
 
@@ -25,7 +28,7 @@ Changing a rule here changes it in both apps once they pick up the new version.
 **UmaOverGlued** (Rust) depends on a tag through git:
 
 ```toml
-uma_core = { git = "https://github.com/m1qn1/uma-core", tag = "v0.1.0" }
+uma_core = { git = "https://github.com/m1qn1/uma-core", tag = "v0.1.1" }
 ```
 
 **UmaGluer** (TypeScript) depends on the npm package, which contains the WebAssembly build,

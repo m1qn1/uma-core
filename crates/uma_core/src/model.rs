@@ -49,6 +49,17 @@ impl BlueSpark {
         Self::ALL.into_iter().find(|b| b.as_str() == s)
     }
 
+    /// As UmaGluer shows it (`BLUE_SPARKS` in `src/veterans/model.ts`).
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Speed => "Speed",
+            Self::Stamina => "Stamina",
+            Self::Power => "Power",
+            Self::Guts => "Guts",
+            Self::Wit => "Wit",
+        }
+    }
+
     /// Factor group id (factor id = group * 100 + stars).
     pub(crate) fn from_group(group: i64) -> Option<Self> {
         Some(match group {
@@ -93,6 +104,22 @@ impl PinkSpark {
 
     pub fn parse(s: &str) -> Option<Self> {
         Self::ALL.into_iter().find(|p| p.as_str() == s)
+    }
+
+    /// As UmaGluer shows it (`PINK_SPARKS` in `src/veterans/model.ts`).
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Turf => "Turf",
+            Self::Dirt => "Dirt",
+            Self::Sprint => "Sprint",
+            Self::Mile => "Mile",
+            Self::Medium => "Medium",
+            Self::Long => "Long",
+            Self::Front => "Front",
+            Self::Pace => "Pace",
+            Self::Late => "Late",
+            Self::End => "End",
+        }
     }
 
     pub(crate) fn from_group(group: i64) -> Option<Self> {
